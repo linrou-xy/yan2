@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2b92e8">
+<meta name="description" content="2027年部分考生初试成绩查询：填写姓名、证件号码、准考证号后查询成绩">
+<link rel="icon" type="image/svg+xml" href="image/favicon.svg">
+<title>全国硕士研究生招生考试部分考生初试成绩查询</title>
+<link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <main class="screen">
+    <header class="appbar">
+      <a class="brand" href="index.html" aria-label="研招网首页">
+        <img src="image/logo.svg" width="34" height="27" alt="">
+        <span class="brand-name">研招网</span>
+      </a>
+      <div class="actions">
+        <button class="icon-btn" type="button" aria-label="个人中心">
+          <img src="image/icon-user.svg" width="20" height="20" alt="">
+        </button>
+        <button class="icon-btn" type="button" aria-label="搜索">
+          <img src="image/icon-search.svg" width="20" height="20" alt="">
+        </button>
+        <button class="icon-btn menu" type="button" aria-label="菜单">
+          <img src="image/icon-menu.svg" width="22" height="22" alt="">
+        </button>
+      </div>
+    </header>
+
+    <div class="banner">2027年部分考生初试成绩查询</div>
+    <div class="notice">姓名、证件号码、准考证号必填。</div>
+    <div class="gap"></div>
+
+    <form class="form" id="queryForm" novalidate>
+      <div class="field" id="f-name">
+        <label for="name">姓名</label>
+        <div class="control">
+          <input id="name" name="name" type="text" placeholder="请输入" autocomplete="off" maxlength="20">
+        </div>
+      </div>
+
+      <div class="field" id="f-id">
+        <label for="idno">证件号码</label>
+        <div class="control">
+          <input id="idno" name="idno" type="text" placeholder="请输入" autocomplete="off" maxlength="18" spellcheck="false">
+        </div>
+      </div>
+
+      <div class="field has-link" id="f-exam">
+        <label for="exam">准考证号</label>
+        <div class="control">
+          <input id="exam" name="exam" type="text" placeholder="请输入" inputmode="numeric" autocomplete="off" maxlength="20">
+        </div>
+        <button class="forgot" type="button" id="forgotBtn">
+          忘记准考证号
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <circle cx="8" cy="8" r="6.6" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M6.4 6.1a1.7 1.7 0 1 1 2.4 1.6c-.5.3-.8.6-.8 1.2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            <circle cx="8" cy="11.4" r=".85" fill="currentColor"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="field" id="f-unit">
+        <label for="unit">报考单位</label>
+        <div class="control">
+          <input id="unit" name="unit" type="text" placeholder="" autocomplete="off" maxlength="40">
+        </div>
+      </div>
+
+      <!-- <div class="field captcha-row" id="f-code">
+        <label for="code">验证码</label>
+        <div class="control">
+          <input id="code" name="code" type="text" placeholder="请输入" inputmode="text" autocomplete="off" maxlength="4" spellcheck="false">
+        </div>
+        <canvas class="captcha" id="captcha" width="315" height="108" role="img"
+                aria-label="图形验证码，点击可刷新" tabindex="0" title="点击刷新验证码"></canvas>
+      </div> -->
+    </form>
+
+    <p class="notes">本系统所有数据均为招生单位提供，招生单位对查询结果负责解释。</p>
+
+    <button class="submit" type="submit" form="queryForm" id="submitBtn">查询</button>
+    <div class="tail"></div>
+
+    <footer class="site-footer">
+      <p>主办单位：<a href="https://chesicc.chsi.com.cn/" target="_blank" rel="noopener">教育部学生服务与素质发展中心</a></p>
+      <p>Copyright © 2003-2026 学信网 All Rights Reserved</p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/index.js" defer></script>
+</body>
+</html>
+
+
+
+
