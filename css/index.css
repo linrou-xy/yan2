@@ -113,7 +113,7 @@
     white-space:nowrap;
   }
   .field > label .req{
-    color:var(--danger);
+    color:#ed1c24;
     margin-right:1px;
   }
   .field .control{position:relative;display:flex;align-items:center;min-width:0}
