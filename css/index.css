@@ -112,6 +112,10 @@
     letter-spacing:.2px;
     white-space:nowrap;
   }
+  .field > label .req{
+    color:var(--danger);
+    margin-right:1px;
+  }
   .field .control{position:relative;display:flex;align-items:center;min-width:0}
 
   .field input[type="text"]{

@@ -32,21 +32,21 @@
 
     <form class="form" id="queryForm" novalidate>
       <div class="field" id="f-name">
-        <label for="name">姓名</label>
+        <label for="name"><span class="req" aria-hidden="true">*</span>姓名</label>
         <div class="control">
           <input id="name" name="name" type="text" placeholder="请输入" autocomplete="off" maxlength="20">
         </div>
       </div>
 
       <div class="field" id="f-id">
-        <label for="idno">证件号码</label>
+        <label for="idno"><span class="req" aria-hidden="true">*</span>证件号码</label>
         <div class="control">
           <input id="idno" name="idno" type="text" placeholder="请输入" autocomplete="off" maxlength="18" spellcheck="false">
         </div>
       </div>
 
       <div class="field has-link" id="f-exam">
-        <label for="exam">准考证号</label>
+        <label for="exam"><span class="req" aria-hidden="true">*</span>准考证号</label>
         <div class="control">
           <input id="exam" name="exam" type="text" placeholder="请输入" inputmode="numeric" autocomplete="off" maxlength="20">
         </div>
@@ -93,6 +93,5 @@
 <script src="js/index.js" defer></script>
 </body>
 </html>
-
 
 
